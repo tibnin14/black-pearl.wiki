@@ -1,0 +1,1 @@
+[black pearl pendant](http://akoya-pearls.bravesites.com/entries/general/why-buy-akoya-pearls-)
